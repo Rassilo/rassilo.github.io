@@ -3,8 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Rassil Ben Rhouma — CTO &amp; Co-Founder, Laevitas</title>
-<meta name="description" content="CTO and co-founder of Laevitas. Real-time crypto derivatives analytics infrastructure." />
+<title>Rassil Ben Rhouma — CTO &amp; Co-Founder, Laevitas · Lead Software Engineer</title>
+<meta name="description" content="CTO and co-founder of Laevitas. Nine years building production systems: real-time data infrastructure, Kubernetes, and AI agents in production." />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Rassil Ben Rhouma — CTO &amp; Co-Founder, Laevitas" />
+<meta property="og:description" content="Nine years building production systems: real-time data infrastructure, Kubernetes, and AI agents in production." />
+<meta name="twitter:card" content="summary" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -177,7 +181,7 @@
     <div class="inner">
       <div class="photo"><img src="assets/rassil-photo1ee.png" alt="Rassil Ben Rhouma" width="112" height="112" /></div>
       <h1>Rassil Ben Rhouma</h1>
-      <div class="role">CTO &amp; Co-Founder, Laevitas</div>
+      <div class="role">CTO &amp; Co-Founder, Laevitas<br />Lead Software Engineer</div>
       <div class="loc"><svg class="i"><use href="#i-pin"/></svg>Tunis, Tunisia</div>
       <div class="avail"><i></i> Open to conversations</div>
 
@@ -186,12 +190,13 @@
         <a href="tel:+21652497659"><svg class="i"><use href="#i-phone"/></svg>+216 52 497 659</a>
         <a href="https://www.linkedin.com/in/rassilbr/" target="_blank" rel="noopener"><svg class="i"><use href="#i-linkedin"/></svg>LinkedIn <span>/rassilbr</span></a>
         <a href="https://github.com/Rassilo/" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg>GitHub <span>/Rassilo</span></a>
-        <a href="uploads/Rassil_Ben_Rhouma_CTO.pdf"><svg class="i"><use href="#i-file"/></svg>Resume <span>PDF</span></a>
+        <a href="uploads/Rassil_Ben_Rhouma_Lead_AI.pdf"><svg class="i"><use href="#i-file"/></svg>Resume <span>PDF</span></a>
       </div>
 
       <div class="toc">
-        <a href="#figures">Figures</a>
+        <a href="#highlights">Highlights</a>
         <a href="#experience">Experience</a>
+        <a href="#consulting">Consulting</a>
         <a href="#stack">Stack</a>
         <a href="#education">Education</a>
       </div>
@@ -202,8 +207,10 @@
     <p class="intro">
       I co-founded <b>Laevitas</b> and run its technology end to end — crypto derivatives analytics for trading
       desks and quant teams. <span class="q">Event-driven ingestion, a ClickHouse warehouse holding seven billion
-      rows of tick data on bare metal, and a public market-data API on self-managed Kubernetes. Nine years
-      building real-time data infrastructure, still hands-on in the codebase.</span>
+      rows of tick data on bare metal, a public market-data API on self-managed Kubernetes, and agents that
+      handle reporting, client replies and incidents. Alongside, I consult for product teams as lead AI and
+      software engineer on <b>Sanena</b> and technical consultant at <b>Zembra</b>. Nine years building
+      production systems, still hands-on in the codebase.</span>
     </p>
 
     <div class="daily">
@@ -217,34 +224,46 @@
         <span class="si si-nestjs" title="NestJS"></span>
         <span class="si si-angular" title="Angular"></span>
         <span class="si si-typescript" title="TypeScript"></span>
+        <span class="si si-python" title="Python"></span>
+        <span class="si si-n8n" title="n8n"></span>
         <span class="si si-grafana" title="Grafana"></span>
         <span class="si si-prometheus" title="Prometheus"></span>
         <span class="si si-stripe" title="Stripe"></span>
       </span>
     </div>
 
-    <section id="figures">
-      <div class="head"><h2>Figures</h2><span class="line"></span></div>
+    <section id="highlights">
+      <div class="head"><h2>Highlights</h2><span class="line"></span></div>
       <div class="figs">
-        <div class="fig">
-          <div class="k"><span class="si si-clickhouse"></span><span class="lbl">Database spend saved</span></div>
-          <div class="v">$8K+ <em>/ month</em></div>
-          <div class="d">Saved every month. Benchmarked managed cloud databases against ClickHouse on bare metal, then migrated the analytics layer — queries got faster, not slower.</div>
-        </div>
         <div class="fig">
           <div class="k"><span class="si si-prometheus"></span><span class="lbl">API availability</span></div>
           <div class="v">99.99<em>%</em></div>
-          <div class="d">Public market-data API: caching, sliding-window rate limiting, graceful degradation, SLO alerting on every hop.</div>
+          <div class="d">Public market-data API: layered caching, sliding-window rate limiting, graceful degradation, SLO alerting on every hop.</div>
+        </div>
+        <div class="fig">
+          <div class="k"><span class="si si-clickhouse"></span><span class="lbl">Cost optimization</span></div>
+          <div class="v">92% <em>lower DB spend</em></div>
+          <div class="d">Managed cloud databases replaced by ClickHouse on bare metal — over $8,000 a month saved, and queries went from seconds to sub-second.</div>
+        </div>
+        <div class="fig">
+          <div class="k"><span class="si si-n8n"></span><span class="lbl">Autonomous AI agents</span></div>
+          <div class="v">3 <em>companies</em></div>
+          <div class="d">Laevitas, Sanena and Zembra: agents that write reports, answer clients, triage incidents and fix scrapers, under approval rules.</div>
+        </div>
+        <div class="fig">
+          <div class="k"><span class="si si-python"></span><span class="lbl">AI cost &amp; quality</span></div>
+          <div class="v">Fewer tokens, <em>same answers</em></div>
+          <div class="d">Common questions answered ahead of time and reviewed, open-weight models benchmarked against hosted ones, output schemas held in tests.</div>
         </div>
         <div class="fig">
           <div class="k"><span class="si si-kubernetes"></span><span class="lbl">Production data</span></div>
           <div class="v">7 <em>billion rows</em></div>
-          <div class="d">Options and futures tick data in ClickHouse, served sub-second to client dashboards and vol-surface analytics.</div>
+          <div class="d">Options and futures tick data in ClickHouse on self-managed Kubernetes, served sub-second to client dashboards.</div>
         </div>
         <div class="fig">
-          <div class="k"><span class="si si-mongodb"></span><span class="lbl">Benchmarked</span></div>
-          <div class="v">1.5 <em>TB</em></div>
-          <div class="d">Of lagging market data used as the benchmark corpus before the migration decision was taken.</div>
+          <div class="k"><span class="si si-githubactions"></span><span class="lbl">Technical leadership</span></div>
+          <div class="v">9 <em>years shipping</em></div>
+          <div class="d">Lead the Laevitas team; set standards, run design reviews and keep shared knowledge bases for each client team.</div>
         </div>
       </div>
     </section>
@@ -255,12 +274,13 @@
       <article class="job">
         <div class="top"><h3>CTO &amp; Co-Founder</h3><span class="org">Laevitas</span><span class="when">2020 — present</span></div>
         <ul>
-          <li>Own technology end to end — architecture, infrastructure, security and the engineering team — from co-founding the company to a production platform serving trading desks.</li>
+          <li>Lead the engineering team and own technology end to end — architecture, infrastructure, security, hiring and mentoring; run design and code reviews and keep architecture and runbooks in a shared knowledge vault.</li>
           <li>Re-architected core analytics from cron and batch jobs into an <b>event-driven pipeline</b> on NATS JetStream and Redis Streams: producer–consumer, replay, at-least-once delivery, sub-second data latency.</li>
           <li>Ran MongoDB Atlas, AWS Aurora and other managed databases against 1.5 TB of lagging market data, then consolidated onto <b>ClickHouse on bare metal</b> — over $8,000 a month saved, multi-second queries to sub-second.</li>
           <li>Architected and operate <b>self-managed Kubernetes (k3s)</b> on bare metal across production and analytics clusters: HA ClickHouse, zero-downtime rollouts, autoscaling, infrastructure as code.</li>
           <li>Raised public API availability to <b>99.99%</b> with multi-layer caching, sliding-window rate limiting, graceful degradation and Prometheus/Grafana SLO alerting.</li>
-          <li>Shipped AI-native access: an <b>MCP server</b> exposing 30+ market-data tools over OAuth 2.1, plus LLM-driven anomaly detection on live derivatives flow.</li>
+          <li>Deployed <b>autonomous agents on Hermes Agent with n8n</b> for market-intelligence reports, client replies and incident triage; built <b>Levi</b>, a Slack operations agent with approval rules and an audit trail.</li>
+          <li>Opened the platform to AI clients: an <b>MCP server</b> exposing 30+ market-data tools over OAuth 2.1, plus an automated daily derivatives report on Telegram and X.</li>
           <li>Own billing and payments — Stripe subscriptions, entitlements, webhooks and invoicing tied to API-key tiers and usage quotas, then x402 on-chain pay-per-request micropayments.</li>
           <li>Built observability from zero across ingestion, storage and API (Grafana, Prometheus, Elasticsearch) and automated runbooks with n8n, including a custom Redis Streams trigger node.</li>
         </ul>
@@ -272,13 +292,75 @@
           <span class="chip"><span class="si si-nestjs"></span>NestJS</span>
           <span class="chip"><span class="si si-angular"></span>Angular</span>
           <span class="chip"><span class="si si-grafana"></span>Grafana</span>
+          <span class="chip"><span class="si si-n8n"></span>n8n</span>
+          <span class="chip">Hermes Agent</span>
+          <span class="chip">MCP</span>
           <span class="chip"><span class="si si-stripe"></span>Stripe</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="consulting">
+      <div class="head"><h2>Consulting &amp; Projects</h2><span class="line"></span></div>
+
+      <article class="job">
+        <div class="top"><h3>Lead AI &amp; Software Engineer</h3><span class="org">Sanena</span><span class="when">Oct 2026 — present</span></div>
+        <ul>
+          <li>Assistant for fund managers that reads fund documents, answers questions and drafts reports.</li>
+          <li>Built Python services (FastAPI) and agent skills for meeting prep, meeting notes, market-news scans and investment memos; answers quote their sources, and every citation is checked against the page.</li>
+          <li>Cut token cost while keeping answer quality: common questions are answered ahead of time, reviewed by an admin and served on a semantic match, with the full agent as fallback.</li>
+          <li>Kept answers predictable with structured reports (charts, tables, timelines) and output schemas held in tests; ran R&amp;D on <b>open-weight models</b>, benchmarking and tuning them against hosted models.</li>
+          <li><b>Rebuilt the platform</b> — TypeScript API and Angular web app — and set up separate <b>dev and production environments</b> on k3s as code, with release promotion and tracing.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip"><span class="si si-python"></span>Python</span>
+          <span class="chip">FastAPI</span>
+          <span class="chip"><span class="si si-nestjs"></span>NestJS</span>
+          <span class="chip"><span class="si si-angular"></span>Angular</span>
+          <span class="chip"><span class="si si-postgresql"></span>PostgreSQL</span>
+          <span class="chip"><span class="si si-kubernetes"></span>k3s</span>
+          <span class="chip">MCP</span>
         </div>
       </article>
 
       <article class="job">
-        <div class="top"><h3>Project Leader</h3><span class="org">Growapp.digital</span><span class="when">May — Jul 2020</span></div>
-        <ul><li>Directed delivery of SaaS marketing-analytics platforms, hands-on across backend and frontend.</li></ul>
+        <div class="top"><h3>Technical Consultant</h3><span class="org">Zembra</span><span class="when">Oct 2026 — present</span></div>
+        <ul>
+          <li>Reviews API that collects reviews from 138 platforms for business software.</li>
+          <li>Reviewed the architecture and infrastructure, and set up an <b>autonomous engineering agent</b> that maintains the scrapers — it detects breakage, investigates and proposes fixes, under read-only production rules.</li>
+          <li>Rebuilt the collection network: proxy service ported from PHP to TypeScript, a browser cluster (controller, worker pool, Redis leases), and Helm, Argo CD and Vault release pipelines.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip"><span class="si si-typescript"></span>TypeScript</span>
+          <span class="chip"><span class="si si-redis"></span>Redis</span>
+          <span class="chip"><span class="si si-kubernetes"></span>Kubernetes</span>
+          <span class="chip">Helm</span>
+          <span class="chip">Argo CD</span>
+          <span class="chip"><span class="si si-hashicorp"></span>Vault</span>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="top"><h3>Engineering Consultant</h3><span class="org">o1 Agency</span><span class="when">May — Sep 2026</span></div>
+        <ul>
+          <li>Market-intelligence platform for Upwork freelancers and agencies.</li>
+          <li>Collected and classified <b>117k+ job postings</b> into a fixed taxonomy, feeding market-trend analytics in ClickHouse.</li>
+          <li>Built job matching, CV analysis and a proposal generator.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip"><span class="si si-nodedotjs"></span>Node.js</span>
+          <span class="chip"><span class="si si-postgresql"></span>PostgreSQL</span>
+          <span class="chip"><span class="si si-clickhouse"></span>ClickHouse</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="earlier">
+      <div class="head"><h2>Earlier Experience</h2><span class="line"></span></div>
+
+      <article class="job">
+        <div class="top"><h3>Software Engineer &amp; Lead</h3><span class="org">Growapp</span><span class="when">May 2020 — Mar 2021</span></div>
+        <ul><li>Led delivery of SaaS marketing-analytics platforms, hands-on across backend and frontend.</li></ul>
         <div class="chips">
           <span class="chip"><span class="si si-spring"></span>Spring Boot</span>
           <span class="chip"><span class="si si-nodedotjs"></span>Node.js</span>
@@ -335,17 +417,32 @@
           <span class="chip"><span class="si si-nodedotjs"></span>Node.js</span>
           <span class="chip"><span class="si si-typescript"></span>TypeScript</span>
           <span class="chip"><span class="si si-python"></span>Python</span>
+          <span class="chip">FastAPI</span>
           <span class="chip"><span class="si si-openjdk"></span>Java / JEE</span>
+        </div></div></div>
+        <div class="row"><div class="k">AI &amp; Agents</div><div class="v"><div class="chips">
+          <span class="chip">LLM integration</span>
+          <span class="chip">Tool calling</span>
+          <span class="chip">Structured outputs</span>
+          <span class="chip">Retrieval over documents</span>
+          <span class="chip">MCP</span>
+          <span class="chip">Hermes Agent</span>
+          <span class="chip"><span class="si si-n8n"></span>n8n</span>
+          <span class="chip">Open-weight model benchmarking</span>
+          <span class="chip">Evaluation &amp; tracing (Phoenix)</span>
         </div></div></div>
         <div class="row"><div class="k">Frontend</div><div class="v"><div class="chips">
           <span class="chip"><span class="si si-angular"></span>Angular</span>
           <span class="chip"><span class="si si-typescript"></span>TypeScript</span>
+          <span class="chip">Next.js</span>
           <span class="chip"><span class="si si-tradingview"></span>TradingView</span>
           <span class="chip"><span class="si si-tailwindcss"></span>TailwindCSS</span>
         </div></div></div>
         <div class="row"><div class="k">Infrastructure</div><div class="v"><div class="chips">
           <span class="chip"><span class="si si-kubernetes"></span>Kubernetes (k3s)</span>
           <span class="chip"><span class="si si-docker"></span>Docker</span>
+          <span class="chip">Helm</span>
+          <span class="chip">Argo CD</span>
           <span class="chip"><span class="si si-hashicorp"></span>Nomad</span>
           <span class="chip"><span class="si si-amazonwebservices"></span>AWS Lambda &amp; S3</span>
           <span class="chip"><span class="si si-cloudflare"></span>Cloudflare</span>
@@ -355,12 +452,11 @@
           <span class="chip"><span class="si si-grafana"></span>Grafana</span>
           <span class="chip"><span class="si si-prometheus"></span>Prometheus</span>
           <span class="chip"><span class="si si-elasticsearch"></span>Elasticsearch</span>
+          <span class="chip">OpenTelemetry</span>
         </div></div></div>
-        <div class="row"><div class="k">Payments &amp; AI</div><div class="v"><div class="chips">
+        <div class="row"><div class="k">Payments</div><div class="v"><div class="chips">
           <span class="chip"><span class="si si-stripe"></span>Stripe</span>
           <span class="chip">x402 micropayments</span>
-          <span class="chip">MCP</span>
-          <span class="chip"><span class="si si-n8n"></span>n8n</span>
         </div></div></div>
       </div>
     </section>
@@ -370,7 +466,6 @@
       <div class="rows">
         <div class="row"><div class="k">2017 — 2021</div><div class="v">Master's in Computer Science — Esprit School of Engineering, Tunis</div></div>
         <div class="row"><div class="k">2014 — 2017</div><div class="v">Bachelor's in Computer Science — Faculty of Sciences of Tunis</div></div>
-        <div class="row"><div class="k">2012</div><div class="v">Baccalaureate in Computer Science — High School of Beni Khalled, grade Good</div></div>
         <div class="row"><div class="k">Languages</div><div class="v">Arabic (native), French (professional), English (professional)</div></div>
       </div>
     </section>
