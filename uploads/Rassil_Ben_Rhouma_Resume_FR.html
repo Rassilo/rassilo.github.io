@@ -201,15 +201,15 @@
   <h2>Profil</h2>
   <p class="summary">
     CTO et cofondateur de <strong>Laevitas</strong>, plateforme d'analyse de dérivés crypto utilisée par des
-    desks de trading et des équipes quant. Neuf ans à construire des systèmes en production de bout en bout —
-    architecture, données, infrastructure et l'équipe qui les fait tourner. Chez Laevitas, j'ai migré la
-    plateforme vers une ingestion événementielle et ClickHouse sur serveurs dédiés, réduisant les coûts de
-    base de données de 92&nbsp;% avec une API publique disponible à 99,99&nbsp;%, et intégré des agents aux
-    opérations quotidiennes&nbsp;: reporting, support client et gestion des incidents. En parallèle, je
-    conseille des équipes produit&nbsp;: lead ingénieur IA et logiciel sur <strong>Sanena</strong>, assistant
-    d'analyse documentaire pour gérants de fonds, et consultant technique chez <strong>Zembra</strong>, API
-    d'avis clients. Toujours dans le code&nbsp;; je fixe les standards, je revois les designs et je documente
-    pour que personne ne devienne un point de défaillance unique.
+    desks de trading et des équipes quant. Neuf ans d'expérience sur des systèmes en production, de
+    l'architecture à l'infrastructure en passant par les données et l'équipe. Chez Laevitas, j'ai migré la
+    plateforme vers une ingestion event-driven et ClickHouse sur bare metal, ce qui a réduit les coûts
+    de base de données de 92&nbsp;%, avec une API publique maintenue à 99,99&nbsp;% de disponibilité. J'y ai
+    aussi mis en place des agents pour le reporting, le support client et la gestion des incidents. En
+    parallèle, je conseille des équipes produit&nbsp;: lead ingénieur IA et logiciel sur <strong>Sanena</strong>,
+    assistant d'analyse documentaire pour gérants de fonds, et consultant technique chez <strong>Zembra</strong>,
+    API d'avis clients. Je reste impliqué dans le code&nbsp;: je définis les standards, je mène les design
+    reviews et je documente pour que le savoir ne dépende d'aucune personne.
   </p>
 </section>
 
@@ -219,27 +219,27 @@
     <div class="tile">
       <div class="name">Disponibilité API</div>
       <div class="fact">99,99&nbsp;% de disponibilité</div>
-      <p>API publique de données de marché&nbsp;: cache multi-niveaux, limitation de débit, dégradation maîtrisée, alertes SLO.</p>
+      <p>API publique de données de marché&nbsp;: caching multi-niveaux, rate limiting, graceful degradation, alerting SLO.</p>
     </div>
     <div class="tile">
       <div class="name">Optimisation des coûts</div>
       <div class="fact">−92&nbsp;% de coûts BDD</div>
-      <p>Bases de données cloud managées remplacées par ClickHouse sur serveurs dédiés — moins cher et plus rapide.</p>
+      <p>Bases de données cloud managées remplacées par ClickHouse sur bare metal, pour un coût moindre et des requêtes plus rapides.</p>
     </div>
     <div class="tile">
       <div class="name">Agents IA autonomes</div>
       <div class="fact">Laevitas · Sanena · Zembra</div>
-      <p>Agents qui rédigent des rapports, répondent aux clients, trient les incidents et réparent les scrapers, sous règles d'approbation.</p>
+      <p>Des agents qui rédigent des rapports, répondent aux clients, trient les incidents et réparent les scrapers, avec validation humaine.</p>
     </div>
     <div class="tile wide">
       <div class="name">Coût &amp; qualité IA</div>
       <div class="fact">Hot knowledge · R&amp;D <span class="exact">open-weight</span></div>
-      <p>Moins de tokens sans perte de qualité&nbsp;: réponses précalculées, benchmarks de modèles, schémas de sortie testés.</p>
+      <p>Moins de tokens consommés sans perte de qualité&nbsp;: réponses précalculées, benchmarks de modèles, sorties testées.</p>
     </div>
     <div class="tile wide">
       <div class="name">Leadership technique</div>
       <div class="fact">Équipe · revues · documentation</div>
-      <p>Direction de l'équipe Laevitas&nbsp;; standards et bases de connaissances partagées pour chaque équipe client.</p>
+      <p>Direction de l'équipe Laevitas, standards de développement et documentation partagée avec chaque équipe client.</p>
     </div>
   </div>
 </section>
@@ -253,12 +253,12 @@
       <div class="job-meta">08/2020 – Aujourd'hui &nbsp;·&nbsp; Tunis, Tunisie</div>
     </div>
     <ul>
-      <li>Dirige l'équipe d'ingénierie et porte la technologie <strong>de bout en bout</strong> — architecture, infrastructure, sécurité, recrutement et mentorat&nbsp;; revues de design et de code, architecture et runbooks tenus dans une base de connaissances partagée</li>
-      <li>Refonte de l'analytique, des jobs cron vers un <strong>pipeline événementiel sur NATS JetStream et Redis Streams</strong> (rejeu, livraison au moins une fois), avec une latence des données sous la seconde</li>
-      <li>Migration des bases managées vers <strong>ClickHouse sur serveurs dédiés</strong> (7&nbsp;Md+ de lignes)&nbsp;: requêtes sous la seconde, coûts de base de données réduits de 92&nbsp;% — <strong>plus de 8&nbsp;000&nbsp;$ économisés par mois</strong></li>
-      <li>Exploitation de <strong>Kubernetes (k3s)</strong> autogéré sur les clusters de production et d'analytique&nbsp;; API publique à <strong>99,99&nbsp;% de disponibilité</strong>&nbsp;; facturation Stripe et paiement à la requête x402</li>
-      <li>Déploiement d'<strong>agents autonomes sur Hermes Agent avec n8n</strong> pour les rapports de veille marché, les réponses clients et le tri des incidents&nbsp;; création de <strong>Levi</strong>, agent d'opérations Slack avec règles d'approbation et piste d'audit</li>
-      <li>Ouverture de la plateforme aux clients IA&nbsp;: <strong>serveur MCP</strong> de 30+ outils de données de marché derrière OAuth 2.1, et rapport quotidien automatisé sur les dérivés publié sur Telegram et X</li>
+      <li>Direction de l'équipe d'ingénierie et responsabilité de toute la technique&nbsp;: architecture, infrastructure, sécurité, recrutement et accompagnement des développeurs&nbsp;; revues de conception et de code, documentation et runbooks centralisés</li>
+      <li>Passage des traitements analytiques, jusque-là en jobs cron, à un <strong>pipeline event-driven sur NATS JetStream et Redis Streams</strong> (replay, at-least-once)&nbsp;: les données arrivent désormais en moins d'une seconde</li>
+      <li>Migration des bases managées vers <strong>ClickHouse sur bare metal</strong> (7&nbsp;Md+ de lignes)&nbsp;: requêtes en moins d'une seconde et coûts de base de données réduits de 92&nbsp;%, soit <strong>plus de 8&nbsp;000&nbsp;$ économisés par mois</strong></li>
+      <li>Administration de clusters <strong>Kubernetes (k3s)</strong> auto-hébergés pour la production et l'analytique&nbsp;; API publique à <strong>99,99&nbsp;% de disponibilité</strong>&nbsp;; facturation Stripe et pay-per-request x402</li>
+      <li>Déploiement d'<strong>agents autonomes sur Hermes Agent avec n8n</strong> pour les rapports de veille marché, les réponses clients et le tri des incidents&nbsp;; conception de <strong>Levi</strong>, agent d'exploitation Slack avec validation des actions sensibles et journal d'audit</li>
+      <li>Ouverture de la plateforme aux clients IA&nbsp;: <strong>serveur MCP</strong> exposant plus de 30 outils de données de marché, sécurisé par OAuth 2.1, et rapport quotidien sur les dérivés publié automatiquement sur Telegram et X</li>
     </ul>
   </div>
 </section>
@@ -273,11 +273,11 @@
     </div>
     <div class="job-sub">Assistant pour gérants de fonds qui lit les documents des fonds, répond aux questions et rédige des rapports.</div>
     <ul>
-      <li>Services Python (FastAPI) et compétences d'agents&nbsp;: préparation de réunions, comptes rendus, veille d'actualité marché et mémos d'investissement&nbsp;; chaque réponse cite ses sources, et chaque citation est vérifiée sur la page</li>
-      <li>Réduction du coût en tokens sans perte de qualité grâce au <strong>hot knowledge</strong>&nbsp;: les questions fréquentes sur les fonds sont traitées à l'avance, validées par un administrateur et servies par correspondance sémantique, avec l'agent complet en repli et suivi des économies</li>
-      <li>Harness prévisible&nbsp;: réponses sous forme de rapports structurés (graphiques, tableaux, chronologies), schémas de sortie et budgets de prompt verrouillés par des tests pour que qualité et coût ne dérivent pas</li>
-      <li>R&amp;D sur les <strong>modèles open-weight</strong>&nbsp;: benchmarks et ajustement face aux modèles hébergés sur les tâches documentaires</li>
-      <li><strong>Refonte de la plateforme</strong> en remplacement de l'ancienne version&nbsp;: API TypeScript (NestJS, MCP SDK) et application web Angular, sécurité Postgres au niveau des lignes&nbsp;; <strong>environnements dev et production</strong> séparés sur k3s en infrastructure as code, avec promotion des releases, traçage et accès production verrouillé</li>
+      <li>Développement de services Python (FastAPI) et d'agents spécialisés&nbsp;: préparation de réunions, comptes rendus, veille de marché et notes d'investissement&nbsp;; chaque réponse cite ses sources, et chaque citation est contrôlée dans la source</li>
+      <li>Réduction du coût en tokens sans perte de qualité grâce au <strong>hot knowledge</strong>&nbsp;: les questions fréquentes sur un fonds sont préparées à l'avance, validées par un administrateur puis servies par recherche sémantique&nbsp;; l'agent complet ne prend le relais que si aucune réponse ne correspond</li>
+      <li>Fiabilisation du harness d'agents&nbsp;: réponses sous forme de rapports structurés (graphiques, tableaux, chronologies), output schemas et taille des prompts couverts par des tests pour éviter toute dérive de qualité ou de coût</li>
+      <li>R&amp;D sur les <strong>modèles open-weight</strong>&nbsp;: benchmarks et tuning face aux modèles hébergés, sur des cas d'usage réels</li>
+      <li><strong>Refonte complète de la plateforme</strong>&nbsp;: API TypeScript (NestJS, MCP SDK) et application web Angular, row-level security Postgres&nbsp;; <strong>environnements de dev et de production</strong> séparés sur k3s, décrits en infrastructure as code, avec promotion des releases, tracing et accès restreint à la production</li>
     </ul>
   </div>
 
@@ -286,10 +286,10 @@
       <div class="job-title">Consultant Technique <span class="at">— Zembra</span></div>
       <div class="job-meta">10/2026 – Aujourd'hui &nbsp;·&nbsp; À distance</div>
     </div>
-    <div class="job-sub">API qui collecte les avis clients de 138 plateformes pour les logiciels métier.</div>
+    <div class="job-sub">API qui agrège les avis clients de 138 plateformes pour les éditeurs de logiciels.</div>
     <ul>
-      <li>Audit de l'architecture et de l'infrastructure, et mise en place d'un <strong>agent d'ingénierie autonome</strong> qui maintient les scrapers — il détecte les pannes, enquête et propose des correctifs, avec un accès production en lecture seule</li>
-      <li>Refonte du réseau de collecte&nbsp;: service proxy porté de PHP vers TypeScript, cluster de navigateurs (contrôleur, pool de workers, baux Redis), et pipelines de release Helm, Argo CD et Vault</li>
+      <li>Audit de l'architecture et de l'infrastructure, et mise en place d'un <strong>agent d'ingénierie autonome</strong> qui maintient les scrapers&nbsp;: il détecte les pannes, en analyse la cause et propose des correctifs, avec un accès en lecture seule à la production</li>
+      <li>Refonte du réseau de collecte&nbsp;: service proxy porté de PHP vers TypeScript, cluster de navigateurs (contrôleur, pool de workers, leases Redis) et pipelines de déploiement Helm, Argo CD et Vault</li>
     </ul>
   </div>
 
@@ -300,8 +300,8 @@
     </div>
     <div class="job-sub">Plateforme de veille de marché pour freelances et agences Upwork.</div>
     <ul>
-      <li>Collecte et classification de <strong>117k+ offres de mission</strong> selon une taxonomie fixe, alimentant l'analyse des tendances du marché dans ClickHouse</li>
-      <li>Matching d'offres, analyse de CV et générateur de propositions <span class="stack">(Next.js, Node.js, Postgres, ClickHouse)</span></li>
+      <li>Collecte et classification de <strong>117k+ offres de mission</strong> selon une taxonomie fixe, pour l'analyse des tendances dans ClickHouse</li>
+      <li>Matching entre profils et offres, analyse de CV et génération de propositions <span class="stack">(Next.js, Node.js, Postgres, ClickHouse)</span></li>
     </ul>
   </div>
 </section>
@@ -315,7 +315,7 @@
       <div class="job-meta">05/2020 – 03/2021 &nbsp;·&nbsp; Tunisie</div>
     </div>
     <ul>
-      <li>Pilotage de la livraison de plateformes SaaS d'analytique marketing, en intervenant sur le backend et le frontend <span class="stack">(Spring Boot, Node.js, Python, Angular, Docker, Jenkins)</span></li>
+      <li>Pilotage de plateformes SaaS d'analytique marketing, avec une contribution directe au backend et au frontend <span class="stack">(Spring Boot, Node.js, Python, Angular, Docker, Jenkins)</span></li>
     </ul>
   </div>
 
@@ -337,7 +337,7 @@
     <dd>Python <span class="dot">·</span> FastAPI <span class="dot">·</span> TypeScript <span class="dot">·</span> NestJS <span class="dot">·</span> Node.js <span class="dot">·</span> Java / JEE <span class="dot">·</span> REST / OpenAPI <span class="dot">·</span> GraphQL <span class="dot">·</span> WebSockets</dd>
 
     <dt>IA &amp; Agents</dt>
-    <dd>Intégration de LLM (Anthropic, OpenAI, Gemini) <span class="dot">·</span> tool calling <span class="dot">·</span> sorties structurées <span class="dot">·</span> recherche dans les documents <span class="dot">·</span> MCP <span class="dot">·</span> Hermes Agent <span class="dot">·</span> n8n <span class="dot">·</span> benchmark et ajustement de modèles open-weight <span class="dot">·</span> évaluation et traçage (Phoenix)</dd>
+    <dd>Intégration de LLM (Anthropic, OpenAI, Gemini) <span class="dot">·</span> tool calling <span class="dot">·</span> structured outputs <span class="dot">·</span> retrieval sur documents <span class="dot">·</span> MCP <span class="dot">·</span> Hermes Agent <span class="dot">·</span> n8n <span class="dot">·</span> benchmarking et tuning de modèles open-weight <span class="dot">·</span> evaluation &amp; tracing (Phoenix)</dd>
 
     <dt>Données</dt>
     <dd>ClickHouse <span class="dot">·</span> PostgreSQL <span class="dot">·</span> MongoDB <span class="dot">·</span> Redis <span class="dot">·</span> NATS JetStream <span class="dot">·</span> Kafka</dd>
@@ -346,7 +346,7 @@
     <dd>Kubernetes (k3s) <span class="dot">·</span> Docker <span class="dot">·</span> Helm <span class="dot">·</span> Argo CD <span class="dot">·</span> GitHub Actions <span class="dot">·</span> AWS <span class="dot">·</span> Hetzner <span class="dot">·</span> Cloudflare</dd>
 
     <dt>Observabilité</dt>
-    <dd>Grafana <span class="dot">·</span> Prometheus <span class="dot">·</span> OpenTelemetry <span class="dot">·</span> Elasticsearch <span class="dot">·</span> conception de SLO et alertes</dd>
+    <dd>Grafana <span class="dot">·</span> Prometheus <span class="dot">·</span> OpenTelemetry <span class="dot">·</span> Elasticsearch <span class="dot">·</span> SLO &amp; alerting</dd>
 
     <dt>Frontend</dt>
     <dd>Angular <span class="dot">·</span> Next.js <span class="dot">·</span> TypeScript <span class="dot">·</span> ECharts</dd>
